@@ -1,6 +1,6 @@
-package com.hcl.hemasri.repository;
+package com.hcl.harsha.repository;
 
-import com.hcl.hemasri.model.Product;
+import com.hcl.harsha.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface ProductRepository extends JpaRepository<Product, Integer> {

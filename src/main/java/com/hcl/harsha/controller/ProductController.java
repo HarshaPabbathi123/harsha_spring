@@ -1,7 +1,7 @@
-package com.hcl.hemasri.controller;
+package com.hcl.harsha.controller;
 
-import com.hcl.hemasri.model.Product;
-import com.hcl.hemasri.repository.ProductRepository;
+import com.hcl.harsha.model.Product;
+import com.hcl.harsha.repository.ProductRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

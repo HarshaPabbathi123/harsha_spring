@@ -1,4 +1,4 @@
-package com.hcl.hemasri.model;
+package com.hcl.harsha.model;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.*;
